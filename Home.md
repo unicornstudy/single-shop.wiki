@@ -8,6 +8,7 @@
 5. [Usecase : 구현 기능 사전 설계](https://github.com/single-shop/wiki/Usecase)
 6. [Features : 최종 구현 기능](https://github.com/single-shop/wiki/Features)
 7. [Issue Posting](https://github.com/single-shop/wiki/Issue-Posting)
+8. [Used Technology](https://github.com/single-shop/wiki/Used-Technology)
 
 ## 프로젝트 정보
 
@@ -32,4 +33,8 @@
 ## Issue Posting
 
 [Issue Posting 바로가기](https://github.com/single-shop/wiki/Issue-Posting)
+
+## Used Technology
+
+[Used Technology 바로가기](https://github.com/single-shop/wiki/Used-Technology)
 
