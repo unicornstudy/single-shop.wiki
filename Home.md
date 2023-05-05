@@ -24,7 +24,7 @@
 
 ## Usecase : 구현 기능 사전 설계
 
-[Usecase 바로가기](https://github.com/unicornstudy/single-shop/wiki/ERD)
+[Usecase 바로가기](https://github.com/unicornstudy/single-shop/wiki/Usecase)
 
 ## Features : 최종 구현 기능
 
