@@ -32,7 +32,7 @@
   - ✅ issue/* : issue를 나누어서 개발에 적용하는 브랜치
 
 ## Single-shop 서버 구조
-![image](https://user-images.githubusercontent.com/79970349/236379108-908f0042-56dd-4518-876c-939685e2fdc9.png)
+![image](https://user-images.githubusercontent.com/79970349/236379211-01443e59-c4af-459c-a23b-c83160ca6ffe.png)
 
 ### 1. Vault
 docker를 이용해 서버의 9200 포트에 Vault컨테이너를 띄웠습니다. 컨테이너 내부적으로는 9200 포트를 설정해 놓았으며 소셜로그인, 카카오페이, db연동시 필요한 데이터를 키-값 형태로 저장했습니다. Vault에 저장된 값은 프로젝트의 yaml파일에서 id: {저장된 키 이름}으로 불러올 수 있습니다. 
