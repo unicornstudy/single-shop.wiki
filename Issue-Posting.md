@@ -23,3 +23,19 @@
 <a href="https://joyfulviper.tistory.com/23">📄 프로젝트에 vault 적용하기</a>
 
 <a href="https://joyfulviper.tistory.com/40">📄 팩토리 메소드 패턴으로 리팩토링</a>
+
+<a href="https://joyfulviper.tistory.com/51">📄 Elasticsearch 도입 이야기: 스프링 부트와 연동하기</a>
+
+<a href="https://joyfulviper.tistory.com/53">📄 Elasticsearch 도입 이야기: 성능 테스트 하기</a>
+
+<a href="https://joyfulviper.tistory.com/54">📄 Elasticsearch 적용 이야기: Kibana 적용기</a>
+
+<a href="https://joyfulviper.tistory.com/55">📄 CQRS패턴 도입 이야기: CQRS 패턴이란?</a>
+
+<a href="https://joyfulviper.tistory.com/56">📄 CQRS패턴 도입 이야기: CQRS 구현 방법</a>
+
+<a href="https://joyfulviper.tistory.com/57">📄 CQRS패턴 도입 이야기: Kafka 조금 알아보기</a>
+
+<a href="https://joyfulviper.tistory.com/58">📄 CQRS패턴 도입 이야기: 프로젝트에 Kafka 적용하기</a>
+
+<a href="https://joyfulviper.tistory.com/59">📄 Elasticsearch 쿼리빌더로 리팩토링</a>
