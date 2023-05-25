@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/79970349/236384005-105bbd1a-1caf-4bfc-8241-23bec87c06ca.png)
+![적용기술](https://github.com/unicornstudy/single-shop/assets/79970349/fe82e671-51e8-4f1b-ada5-dfe02e78d473)
 
 ### 🚀 JAVA, Spring boot, MySQL, Spring data JPA, Gradle, AWS EC2, AWS RDS
 - Java 버전 17 사용
@@ -14,9 +14,10 @@
 ### 🚀 Docker, Vault
 - Docker를 이용해 ElasticSearch 클러스터 생성 및 Vault 서버 실행
 ---
-### 🚀 ElasticSearch
+### 🚀 ElasticSearch & Kibana
 - 단일 클러스터로 적용
 - 조회시 ElasticSearchRepository를 이용해 조회
+- Kibana를 이용해 통계 자료 시각화(가장 많이 팔린 상품, 매출 통계, 가장 구매를 많이 한 사용자)
 ---
 ### 🚀 Nginx
 - Nginx의 리버스 프록시 기능을 이용해 무중단 배포
@@ -32,3 +33,8 @@
 - Step을 구독 취소 -> 구독 결제의 순서로 구현했기 때문에 구독 취소한 사용자가 다시 구독처리 될 상황은 없음
 - 배치과정을 비동기로 처리해서 성능향상
 - 비동기 처리시 데이터를 읽어올 때 멀티 스레드에 안전한 JpaItemReader를 이용해 동시성 문제 제어 
+---
+### 🚀 Apache Kafka
+- MySQL과 Elasticsearch 저장소의 데이터 일관성을 위해 두 저장소 사이 Kafka로 중계
+- 메시지 큐 오류 시 다른 토픽에 전송하도록 예외 처리
+- AOP를 이용해 RDBMS 저장 메소드 종료시 Kafka에 전송하도록 구현
